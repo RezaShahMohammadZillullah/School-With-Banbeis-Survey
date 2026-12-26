@@ -1,0 +1,6 @@
+{
+  "name": "Tadabburul Quran — Madrasa Patch Export",
+  "description": "Direct download archive for the 6 verified Git commit patches implementing Digital Hajira, Admission, and Hisab on Academy base commit 2e5f4a1.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
